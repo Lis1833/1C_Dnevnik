@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1bb7353b-0069-4470-9afe-2305304426f1">
+  <producedTypes>
+    <objectType typeId="900698e2-7075-4125-afde-26f6c94ffdfd" valueTypeId="b71bc24b-be36-4acf-955d-c2ad7127b042"/>
+    <refType typeId="ecfcf3ee-1667-4184-b9f0-b010e8d821a4" valueTypeId="e49ee716-2ff9-47ae-a0b9-cb6855666725"/>
+    <selectionType typeId="6f38298b-6678-4077-a10d-624aaa36677a" valueTypeId="e50bbe08-2c96-406e-8cff-43d8e98f762f"/>
+    <listType typeId="627f0bd6-a20d-4f90-9682-a5795aacdfa9" valueTypeId="4941885a-23ef-4f8f-954c-e355a2c85832"/>
+    <managerType typeId="c080dc14-3a11-4d99-875e-c0ab554a646d" valueTypeId="9745192d-2fb3-4ecc-9cf0-473122d612d4"/>
+  </producedTypes>
+  <name>УчебныйДень</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учебный день</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <listPresentation>
+    <key>ru</key>
+    <value>Учебные дни</value>
+  </listPresentation>
+  <numberType>String</numberType>
+  <numberLength>8</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <defaultObjectForm>Document.УчебныйДень.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.УчебныйДень.Form.ФормаСписка</defaultListForm>
+  <registerRecords>AccumulationRegister.ПрошедшиеЗанятия</registerRecords>
+  <registerRecords>InformationRegister.ДомашниеЗадания</registerRecords>
+  <registerRecords>InformationRegister.Оценки</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <forms uuid="18a01bc7-ec52-416b-b003-5f95d9cc7aec">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="e955c39b-c687-4c4b-b660-a36c9e4a0a9e">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="c2eb3511-39a1-4055-980a-c6d6d6c6a8c7">
+    <producedTypes>
+      <objectType typeId="66deb322-ed47-4c25-a1ac-bab09cba6faa" valueTypeId="4461ae7f-8c08-4131-aec5-ed9aaaadd19f"/>
+      <rowType typeId="7ceec0a7-eed2-4be9-a4ee-37dca7348d49" valueTypeId="98ebe609-7efb-4d66-95a9-d937a8a3f5b1"/>
+    </producedTypes>
+    <name>Уроки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уроки</value>
+    </synonym>
+    <attributes uuid="7478f395-3b5a-4501-bee1-5ffa10804708">
+      <name>Предмет</name>
+      <synonym>
+        <key>ru</key>
+        <value>Предмет</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Предметы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="456a9d61-99b1-4b77-bb4c-5752b8be66b2">
+      <name>ДомашнееЗадание</name>
+      <synonym>
+        <key>ru</key>
+        <value>Домашнее задание</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>300</length>
+        </stringQualifiers>
+      </type>
+      <multiLine>true</multiLine>
+      <extendedEdit>true</extendedEdit>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="6e0c0cfc-938c-4156-900c-7b9ebc65255d">
+      <name>Выполнено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Выполнено</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="9e4a03dd-c914-40e5-bdb3-30571f53641a">
+      <name>Оценка</name>
+      <synonym>
+        <key>ru</key>
+        <value>Оценка</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>1</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="79508922-8888-44c3-9eba-eeab08f29ae9">
+      <name>КомментарийУчителя</name>
+      <synonym>
+        <key>ru</key>
+        <value>Комментарий учителя</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>300</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <commands uuid="eee051a0-13af-4ace-8692-a6fb05c073d2">
+    <name>ЗаполнитьРасписаниеНаСледующуюНеделю</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заполнить расписание на следующую неделю</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType>
+      <types>DocumentRef.УчебныйДень</types>
+    </commandParameterType>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Document>

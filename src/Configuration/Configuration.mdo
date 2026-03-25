@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="890ef34a-e124-49ab-9d9b-ef9cb1213b36">
+  <name>Дневник</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дневник</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="9d7345a2-5629-4c9b-873a-f28afc97a066"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="795e25f7-2e40-4163-afa9-71fb43d9cd4f"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="641346b7-c07d-4359-8859-908b4ad0804a"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="0f2da7c8-150b-43b6-9e2a-9a7cde119d45"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="e913ba49-7800-461f-b505-49c81039047e"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="b1ac5c08-c68f-4ee7-9390-c6b96e2eff9d"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="dc898541-41d4-427e-9fc7-ae6254d03951"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <clientApplicationWindowsOpenVariant>OpenDataInDialogs</clientApplicationWindowsOpenVariant>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.8</compatibilityMode>
+  <languages uuid="a7a84102-9914-4a67-a786-3f199c4f38ce">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <commonModules>CommonModule.Серверный</commonModules>
+  <commonForms>CommonForm.Планировщик</commonForms>
+  <catalogs>Catalog.Кабинеты</catalogs>
+  <catalogs>Catalog.Учителя</catalogs>
+  <catalogs>Catalog.Предметы</catalogs>
+  <documents>Document.УчебныйДень</documents>
+  <reports>Report.Успеваемость</reports>
+  <reports>Report.ПрошедшиеЗанятия</reports>
+  <informationRegisters>InformationRegister.Оценки</informationRegisters>
+  <informationRegisters>InformationRegister.ДомашниеЗадания</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.ПрошедшиеЗанятия</accumulationRegisters>
+</mdclass:Configuration>
